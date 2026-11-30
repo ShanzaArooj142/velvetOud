@@ -3,28 +3,24 @@ import React from "react";
 const WhyChoose = () => {
   const features = [
     {
-      number: "01",
-      title: "Timeless Designs",
+      title: "Clear Specs & Fair Pricing",
       description:
-        "Discover elegant watches designed to match every style and every special moment.",
+        "Every listing includes straightforward details on movement, sizing, and materials so you know what to expect upfront.",
     },
     {
-      number: "02",
-      title: "Quality & Craftsmanship",
+      title: "Balanced Proportions",
       description:
-        "Every timepiece reflects attention to detail, thoughtful design and quality.",
+        "Easy-to-wear case sizes and comfortable straps selected for clean wrist presence without excess bulk.",
     },
     {
-      number: "03",
-      title: "Styles for Everyone",
+      title: "Men's & Women's Options",
       description:
-        "Explore beautiful collections of watches for both men and women.",
+        "Thoughtful silhouettes suited to daily office wear, casual routines, and formal occasions.",
     },
     {
-      number: "04",
-      title: "Customer Satisfaction",
+      title: "Easy Sizing & Guidance",
       description:
-        "We aim to make every shopping experience special with care and trust.",
+        "Clear reference points to help you pick the right fit or gift style before placing your order.",
     },
   ];
 
@@ -46,25 +42,21 @@ const WhyChoose = () => {
             </span>
           </h2>
 
-          <p className="text-gray-300 text-sm md:text-base max-w-xl mx-auto leading-7">
-            More than just a watch, it's a reflection of your style,
-            personality and timeless elegance.
+          <p className="text-gray-300 text-sm md:text-base max-w-xl mx-auto leading-[1.7]">
+            Practical details, honest listings, and dependable watches
+            you can wear with confidence every day.
           </p>
         </div>
 
         {/* 4 Simple Columns */}
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
           {features.map((item) => (
-            <div key={item.number} className="border-t border-[#C6A15B]/50 pt-5">
-              <p className="text-xs tracking-[3px] text-[#C6A15B] mb-3">
-                {item.number}
-              </p>
-
+            <div key={item.title} className="border-t border-[#C6A15B]/50 pt-5">
               <h3 className="text-xl font-serif text-white mb-3">
                 {item.title}
               </h3>
 
-              <p className="text-gray-400 text-sm leading-7">
+              <p className="text-gray-400 text-sm leading-[1.7]">
                 {item.description}
               </p>
             </div>
@@ -74,7 +66,7 @@ const WhyChoose = () => {
         {/* Bottom Quote */}
         <div className="text-center mt-14">
           <p className="text-[#C6A15B] text-xl font-serif italic">
-            "Elegance in Every Second."
+            “Built for Everyday Wear.”
           </p>
         </div>
 

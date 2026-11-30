@@ -13,7 +13,7 @@ const OurStory = () => {
           <Link to="/shop" className="group block cursor-pointer mt-10 overflow-hidden rounded-xl">
             <img
               src="/about2.jpeg"
-              alt="Men Luxury Watch"
+              alt="Men's Watch"
               className="w-full h-[320px] object-cover rounded-xl transition duration-300 group-hover:scale-105"
             />
           </Link>
@@ -21,7 +21,7 @@ const OurStory = () => {
           <Link to="/shop" className="group block cursor-pointer overflow-hidden rounded-xl">
             <img
               src="/about3.jpeg"
-              alt="Women Luxury Watch"
+              alt="Women's Watch"
               className="w-full h-[320px] object-cover rounded-xl transition duration-300 group-hover:scale-105"
             />
           </Link>
@@ -36,27 +36,27 @@ const OurStory = () => {
           </p>
 
           <h2 className="text-4xl md:text-5xl font-serif mb-6">
-            Our <span className="text-[#C6A15B]">Story</span>
+            Our <span className="text-[#C6A15B] italic">Story</span>
           </h2>
 
           <div className="w-20 h-[2px] bg-[#C6A15B] mb-6"></div>
 
           <h3 className="text-2xl font-serif italic text-[#C6A15B] mb-5">
-            Every Second Tells a Story
+            “Every Second Tells a Story”
           </h3>
 
-          <p className="text-gray-400 leading-8 mb-5">
-            Welcome to VelvetOud, where timeless elegance
-            meets modern style. We believe a watch is more
-            than just an accessory; it is a reflection of
-            personality, confidence and individuality.
+          <p className="text-gray-400 leading-[1.7] mb-5">
+            VelvetOud started with a simple idea: a good watch
+            should fit naturally into daily life without feeling
+            overdone. We focus on clean dials, balanced proportions,
+            and comfortable straps that sit right on the wrist.
           </p>
 
-          <p className="text-gray-400 leading-8 mb-8">
-            From sophisticated men's watches to elegant
-            women's timepieces, our collections are designed
-            to make every moment special. Our passion is to
-            bring beauty, style and elegance to your everyday life.
+          <p className="text-gray-400 leading-[1.7] mb-8">
+            Each piece in our catalog is selected from trusted
+            suppliers and checked before dispatch so what arrives
+            at your door feels dependable, whether you wear it to
+            work, formal evenings, or give it as a gift.
           </p>
 
           <Link

@@ -4,6 +4,7 @@ import OurStory from '../components/about/OurStory'
 import MissionVision from '../components/about/MissionVision'
 import WhyChoose from '../components/about/WhyChoose'
 import OurCommitment from '../components/about/OurCommitment'
+import ExploreCollectionCta from '../components/about/ExploreCollectionCta'
 
 
 const About = () => {
@@ -14,6 +15,7 @@ const About = () => {
      <MissionVision/>
      <WhyChoose/>
      <OurCommitment/>
+     <ExploreCollectionCta/>
     </div>
   )
 }

@@ -1,7 +1,7 @@
 import React from "react";
 
 const bgImage =
- " https://media.istockphoto.com/id/1822889082/vector/luxury-background-curved-shapes-lines-lights-and-shadows.jpg?s=612x612&w=0&k=20&c=jfMsPDaJITe72HyX6w2qQP7yT8rNJQlL4tUEYpttMMI=";
+  "https://img.magnific.com/premium-vector/print_42098-3425.jpg?semt=ais_hybrid&w=740&q=80";
 
 const MissionVision = () => {
   return (
@@ -31,23 +31,21 @@ const MissionVision = () => {
         {/* Mission Row */}
         <div className="grid grid-cols-1 md:grid-cols-2 gap-10 items-center pb-14 border-b border-[#C6A15B]/20">
           <div>
-            <p className="text-[#C6A15B] text-xs uppercase tracking-[3px] mb-3">
-              01 · Mission
-            </p>
             <h3 className="text-3xl font-serif mb-4">
               Our Mission
             </h3>
-            <p className="text-gray-300 leading-8">
-              To offer elegant and stylish timepieces that bring quality,
-              confidence and beauty to everyday moments. We aim to make every
-              customer feel special with our collections.
+            <p className="text-gray-300 leading-[1.7]">
+              To curate watches with clear specifications, honest pricing,
+              and dependable build quality so buyers know exactly what they
+              are getting before they order. We focus on secure packaging
+              and straightforward support from checkout to delivery.
             </p>
           </div>
 
           <div className="overflow-hidden rounded-xl border border-[#C6A15B]/30">
             <img
-              src="/about4.jpeg"
-              alt="Luxury Watch"
+              src="/img8.jpeg"
+              alt="Watch on wrist"
               className="w-full h-64 object-cover transition duration-300 hover:scale-105"
             />
           </div>
@@ -57,23 +55,21 @@ const MissionVision = () => {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-10 items-center pt-14">
           <div className="order-2 md:order-1 overflow-hidden rounded-xl border border-[#C6A15B]/30">
             <img
-              src="/about5.jpeg"
-              alt="Elegant Watch"
+              src="/img9.jpeg"
+              alt="Classic timepiece display"
               className="w-full h-64 object-cover transition duration-300 hover:scale-105"
             />
           </div>
 
           <div className="order-1 md:order-2">
-            <p className="text-[#C6A15B] text-xs uppercase tracking-[3px] mb-3">
-              02 · Vision
-            </p>
             <h3 className="text-3xl font-serif mb-4">
               Our Vision
             </h3>
-            <p className="text-gray-300 leading-8">
-              To become a trusted watch brand known for timeless designs,
-              customer satisfaction and lasting elegance. We envision a brand
-              that makes every moment meaningful.
+            <p className="text-gray-300 leading-[1.7]">
+              To build lasting trust as an online watch destination where
+              repeat buyers return for consistent accuracy, transparent
+              policies, and classic designs that stay relevant well beyond
+              passing trends.
             </p>
           </div>
         </div>
@@ -81,7 +77,7 @@ const MissionVision = () => {
         {/* Bottom Text */}
         <div className="text-center mt-14">
           <p className="text-[#C6A15B] text-xl md:text-2xl font-serif italic">
-            Every Moment Matters
+            “Built to Last Beyond the Moment”
           </p>
         </div>
 

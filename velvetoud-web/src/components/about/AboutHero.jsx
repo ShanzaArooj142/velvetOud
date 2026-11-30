@@ -25,18 +25,16 @@ const AboutHero = () => {
             </p>
           </div>
 
-          <h1 className="text-6xl md:text-7xl  leading-[1.08] mb-6 font-serif">
+          <h1 className="text-6xl md:text-7xl leading-[1.08] mb-6 font-serif">
             Time Defines
-            <span className="text-[#C6A15B]  italic bg-gradient-to-r from-[#E5C687] via-[#C6A15B] to-[#9E7B3B] bg-clip-text text-transparent block mt-1 font-serif">
+            <span className="text-[#C6A15B] italic bg-gradient-to-r from-[#E5C687] via-[#C6A15B] to-[#9E7B3B] bg-clip-text text-transparent block mt-1 font-serif">
               Elegance
             </span>
           </h1>
 
-          <p className="text-gray-300 text-sm md:text-base leading-7 max-w-md mb-8">
-            At VelvetOud, we believe that a watch is more
-            than just a timepiece. It is a symbol of style,
-            confidence and timeless elegance. Discover
-            luxury that makes every moment special.
+          <p className="text-gray-300 text-sm md:text-base leading-[1.7] max-w-md mb-8">
+            Clean dials, balanced proportions and dependable build, checked
+            before every dispatch.
           </p>
 
           <Link
@@ -56,8 +54,8 @@ const AboutHero = () => {
           <div className="relative w-full max-w-[360px] md:max-w-[400px] rotate-3 overflow-hidden rounded-2xl">
 
             <img
-              src="/about1.jpeg"
-              alt="VelvetOud Luxury Watch"
+              src="/about5.jpeg"
+              alt="VelvetOud Watch"
               className="w-full h-[300px] md:h-[370px] object-cover rounded-2xl cursor-pointer transition duration-300 hover:scale-105"
             />
 

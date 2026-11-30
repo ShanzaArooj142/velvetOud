@@ -7,21 +7,21 @@ const OurCommitment = () => {
   const commitments = [
     {
       number: "01",
-      title: "Quality First",
+      title: "Verified Order Accuracy",
       description:
-        "We are committed to offering carefully selected timepieces with attention to quality and detail.",
+        "We match every order to its listed case size, dial details, and strap type before packing so there are no surprises on arrival.",
     },
     {
       number: "02",
-      title: "Customer Experience",
+      title: "Clear Warranty & Returns",
       description:
-        "Your satisfaction matters to us. We aim to make every shopping experience smooth and memorable.",
+        "Every watch includes transparent warranty coverage and straightforward return or exchange rules with no hidden conditions.",
     },
     {
       number: "03",
-      title: "Timeless Style",
+      title: "Fast Issue Resolution",
       description:
-        "We bring you elegant designs that complement your personality and remain stylish through time.",
+        "If an item arrives damaged, defective, or incorrect, reach out to support for a prompt replacement or refund under our policy.",
     },
   ];
 
@@ -48,15 +48,14 @@ const OurCommitment = () => {
             </span>
           </h2>
 
-          <p className="text-gray-300 text-sm md:text-base leading-7 mb-8">
-            At VelvetOud, we believe every detail matters.
-            Our commitment is to quality, customer happiness
-            and timeless elegance.
+          <p className="text-gray-300 text-sm md:text-base leading-[1.7] mb-8">
+            At VelvetOud, trust comes from clear terms, careful
+            packing, and standing behind every order we ship.
           </p>
 
           <div className="border-l-2 border-[#C6A15B] pl-4">
             <p className="text-lg md:text-xl font-serif italic text-[#C6A15B]">
-              "Your Trust, Our Timeless Promise."
+              “Straight Answers, Dependable Service.”
             </p>
             <p className="text-gray-500 text-xs mt-2 tracking-[4px]">
               VELVETOUD
@@ -78,7 +77,7 @@ const OurCommitment = () => {
                 {item.title}
               </h3>
 
-              <p className="text-gray-400 text-sm md:text-base leading-7">
+              <p className="text-gray-400 text-sm md:text-base leading-[1.7]">
                 {item.description}
               </p>
             </div>
