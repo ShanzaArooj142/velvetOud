@@ -1,4 +1,6 @@
 import React from "react";
+import { motion } from "framer-motion";
+import { FadeIn, SlideLeft, SlideRight, SlideUp, ZoomIn } from "../utility/Animation";
 
 const WhyChoose = () => {
   const features = [
@@ -30,7 +32,12 @@ const WhyChoose = () => {
       <div className="max-w-6xl mx-auto">
 
         {/* Heading */}
-        <div className="text-center mb-14">
+        <motion.div 
+         variants={ZoomIn(0.2)}
+            initial="hidden"
+            whileInView="visible"
+            viewport={{ once: true }}
+         className="text-center mb-14">
           <p className="text-[#C6A15B] uppercase tracking-[4px] text-xs md:text-sm mb-3">
             The VelvetOud Difference
           </p>
@@ -46,10 +53,16 @@ const WhyChoose = () => {
             Practical details, honest listings, and dependable watches
             you can wear with confidence every day.
           </p>
-        </div>
+        </motion.div>
 
         {/* 4 Simple Columns */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+        <motion.div 
+         variants={SlideUp(0.6)}
+            initial="hidden"
+            whileInView="visible"
+            viewport={{ once: false }}
+        
+         className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
           {features.map((item) => (
             <div key={item.title} className="border-t border-[#C6A15B]/50 pt-5">
               <h3 className="text-xl font-serif text-white mb-3">
@@ -61,14 +74,19 @@ const WhyChoose = () => {
               </p>
             </div>
           ))}
-        </div>
+        </motion.div>
 
         {/* Bottom Quote */}
-        <div className="text-center mt-14">
+        <motion.div 
+         variants={FadeIn(0.6)}
+            initial="hidden"
+            whileInView="visible"
+            viewport={{ once: true }}
+          className="text-center mt-14">
           <p className="text-[#C6A15B] text-xl font-serif italic">
             “Built for Everyday Wear.”
           </p>
-        </div>
+        </motion.div>
 
       </div>
 
