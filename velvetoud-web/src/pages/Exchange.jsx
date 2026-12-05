@@ -1,8 +1,13 @@
 import React from 'react'
+import ReturnHero from '../components/exchange/ReturnHero'
+import ReturnGuide from '../components/exchange/ReturnGuide'
 
 const Exchange = () => {
   return (
-    <div>Exchange</div>
+    <div>
+      <ReturnHero/>
+      <ReturnGuide/>
+    </div>
   )
 }
 
