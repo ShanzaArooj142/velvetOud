@@ -1,13 +1,10 @@
 import React from "react";
 import { Link } from "react-router-dom";
-import {
-  FiPackage,
-  FiTruck,
-  FiCheckCircle,
-  FiRefreshCw,
-  FiArrowRight,
-  FiAlertCircle,
-} from "react-icons/fi";
+import { motion } from "framer-motion";
+import {  FiPackage,  FiTruck,  FiCheckCircle, FiRefreshCw, FiArrowRight, FiAlertCircle,} from "react-icons/fi";
+import { FadeIn, SlideDown, SlideUp, ZoomIn } from "../utility/Animation";
+
+const MotionLink = motion.create(Link);
 
 const ReturnGuide = () => {
   const steps = [
@@ -53,28 +50,52 @@ const ReturnGuide = () => {
   ];
 
   return (
-    <section className="bg-[#0B0B0D] text-white py-12 px-6 md:px-16">
+    <section className="bg-[#0B0B0D] text-white py-12 px-6 md:px-16 overflow-hidden">
       <div className="max-w-6xl mx-auto">
 
         {/* Top Heading */}
-        <div className="text-center mb-10">
-          <p className="text-[#C6A15B] text-xs uppercase tracking-[0.28em] mb-2">
+        <div  className="text-center mb-10"  >
+          <motion.p 
+            variants={SlideUp(0.2)}
+          initial="hidden"
+          whileInView="visible"
+          viewport={{ once: false }}
+          
+           className="text-[#C6A15B] text-xs uppercase tracking-[0.28em] mb-2">
             Simple Returns
-          </p>
-          <h2 className="font-serif text-3xl sm:text-4xl md:text-5xl font-normal tracking-wide text-white mb-2">
+          </motion.p>
+          <motion.h2 
+            variants={ZoomIn(0.2)}
+          initial="hidden"
+          whileInView="visible"
+          viewport={{ once: false }}
+          
+           className="font-serif text-3xl sm:text-4xl md:text-5xl font-normal tracking-wide text-white mb-2">
             How It <span className="italic text-[#C6A15B]">Works</span>
-          </h2>
-          <p className="text-gray-400 text-sm">
+          </motion.h2>
+          <motion.p 
+            variants={SlideDown(0.2)}
+            initial="hidden"
+            whileInView="visible"
+            viewport={{ once: true }}
+          
+           className="text-gray-400 text-sm">
             A clear, insured, and hassle-free process
-          </p>
+          </motion.p>
         </div>
 
         {/* 4 Steps Row with Gold Hover Effect */}
         <div className="grid grid-cols-1 md:grid-cols-7 gap-5 items-start mb-9">
           {steps.map((step, index) => (
             <React.Fragment key={step.num}>
-              <div className="group flex flex-col items-center text-center cursor-pointer">
-                <div className="w-15 h-15 rounded-full bg-[#121216] border border-[#C6A15B]/60 flex items-center justify-center text-[#C6A15B] mb-4 transition-all duration-300 group-hover:bg-[#C6A15B] group-hover:text-[#0B0B0D] group-hover:border-[#C6A15B] group-hover:scale-110 group-hover:shadow-[0_0_25px_rgba(198,161,91,0.4)]">
+              <motion.div
+                variants={FadeIn(0.2 + index * 0.15)}
+                initial="hidden"
+                whileInView="visible"
+                viewport={{ once: true }}
+                className="group flex flex-col items-center text-center cursor-pointer"
+              >
+                <div className="w-14 h-14 rounded-full bg-[#121216] border border-[#C6A15B]/60 flex items-center justify-center text-[#C6A15B] mb-4 transition-all duration-300 group-hover:bg-[#C6A15B] group-hover:text-[#0B0B0D] group-hover:border-[#C6A15B] group-hover:scale-110 group-hover:shadow-[0_0_25px_rgba(198,161,91,0.4)]">
                   {step.icon}
                 </div>
                 <h3 className="font-serif text-lg font-normal text-white mb-1.5 whitespace-nowrap transition-colors duration-300 group-hover:text-[#C6A15B]">
@@ -83,7 +104,7 @@ const ReturnGuide = () => {
                 <p className="text-gray-400 text-xs sm:text-sm leading-relaxed max-w-[215px]">
                   {step.desc}
                 </p>
-              </div>
+              </motion.div>
 
               {index < steps.length - 1 && (
                 <div className="hidden md:flex justify-center items-center pt-5 text-[#C6A15B]/80">
@@ -96,19 +117,29 @@ const ReturnGuide = () => {
 
         {/* Pill-Shaped Gold CTA Button */}
         <div className="text-center mb-12">
-          <Link
+          <MotionLink
+            variants={ZoomIn(0.4)}
+            initial="hidden"
+            whileInView="visible"
+            viewport={{ once: true }}
             to="/contact"
             className="inline-block bg-[#C6A15B] text-[#0B0B0D] font-medium text-sm px-9 py-3.5 rounded-full hover:bg-[#d6b26d] transition duration-300"
           >
             Start a Return
-          </Link>
+          </MotionLink>
         </div>
 
         {/* Bottom Two Cards */}
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
 
           {/* Left Card: Our Return Policy */}
-          <div className="bg-[#121216] border border-[#C6A15B]/30 rounded-2xl p-6 sm:p-7">
+          <motion.div
+            variants={FadeIn(0.3)}
+            initial="hidden"
+            whileInView="visible"
+            viewport={{ once: true }}
+            className="bg-[#121216] border border-[#C6A15B]/30 rounded-2xl p-6 sm:p-7"
+          >
             <div className="flex items-center gap-3 mb-5">
               <div className="w-8 h-8 rounded-full bg-[#C6A15B] text-[#0B0B0D] flex items-center justify-center font-bold text-sm shrink-0">
                 ✓
@@ -131,17 +162,23 @@ const ReturnGuide = () => {
                 </li>
               ))}
             </ul>
-          </div>
+          </motion.div>
 
           {/* Right Card: Conditions & Exceptions + Link to Full FAQ Page */}
-          <div className="bg-[#121216] border border-[#C6A15B]/30 rounded-2xl p-6 sm:p-7 flex flex-col justify-between">
+          <motion.div
+            variants={FadeIn(0.45)}
+            initial="hidden"
+            whileInView="visible"
+            viewport={{ once: true }}
+            className="bg-[#121216] border border-[#C6A15B]/30 rounded-2xl p-6 sm:p-7 flex flex-col justify-between"
+          >
             <div>
               <div className="flex items-center gap-3 mb-5">
                 <div className="w-8 h-8 rounded-full bg-[#C6A15B] text-[#0B0B0D] flex items-center justify-center shrink-0">
                   <FiAlertCircle size={18} />
                 </div>
                 <h3 className="font-serif text-2xl font-normal text-white">
-                  Conditions &amp; <span className="italic text-[#C6A15B]">Exceptions</span>
+                  Conditions & <span className="italic text-[#C6A15B]">Exceptions</span>
                 </h3>
               </div>
 
@@ -167,7 +204,7 @@ const ReturnGuide = () => {
                 Visit Full FAQs →
               </Link>
             </div>
-          </div>
+          </motion.div>
 
         </div>
 

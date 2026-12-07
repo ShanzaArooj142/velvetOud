@@ -1,45 +1,59 @@
 import React from "react";
 import { motion } from "framer-motion";
+import { FadeIn, SlideUp } from "../utility/Animation";
 
-const Heroshipping= () => {
+const ShippingPolicy = () => {
   return (
-    <section className="bg-[#0B0B0D] text-white py-16 sm:py-20 px-6 md:px-16 border-b border-[#C6A15B]/25 text-center overflow-x-hidden">
-      <div className="max-w-3xl mx-auto">
+    <section
+      style={{
+        backgroundImage: `url("https://i.pinimg.com/736x/d6/45/38/d6453804ff4c563885e57b459d6e6e87.jpg")`,
+      }}
+      className="relative bg-cover bg-center bg-no-repeat text-white py-20 px-5 text-center border-b border-[#C6A15B]/70 overflow-hidden"
+    >
+      {/* Dark Overlay for Readability */}
+      <div className="absolute inset-0 bg-[#0B0B0D]/80 pointer-events-none"></div>
+
+      <div className="relative z-10 max-w-4xl mx-auto">
         <motion.p
-          initial={{ opacity: 0, y: 12 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.45 }}
-          viewport={{ once: false }}
-          className="text-xs uppercase tracking-[4px] text-[#C6A15B] mb-3"
+          variants={FadeIn(0.1)}
+          initial="hidden"
+          whileInView="visible"
+          viewport={{ once: true }}
+          className="text-[#C6A15B] text-[10px] tracking-[0.4em] uppercase mb-3"
         >
           Customer Support
         </motion.p>
 
         <motion.h1
-          initial={{ opacity: 0, y: 18 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.5, delay: 0.1 }}
-          viewport={{ once: false }}
-          className="text-3xl sm:text-5xl font-serif uppercase tracking-[3px] text-white mb-4"
+          variants={SlideUp(0.2)}
+          initial="hidden"
+          whileInView="visible"
+          viewport={{ once: true }}
+          className="font-serif text-3xl sm:text-4xl md:text-5xl uppercase tracking-wide"
         >
           Shipping <span className="text-[#C6A15B] italic">Policy</span>
         </motion.h1>
 
-        <div className="w-16 h-[2px] bg-[#C6A15B] mx-auto mb-4" />
+        <motion.div
+          variants={FadeIn(0.3)}
+          initial="hidden"
+          whileInView="visible"
+          viewport={{ once: true }}
+          className="w-14 h-[2px] bg-[#C6A15B] mx-auto mt-4 mb-5"
+        ></motion.div>
 
         <motion.p
-          initial={{ opacity: 0 }}
-          whileInView={{ opacity: 1 }}
-          transition={{ duration: 0.5, delay: 0.2 }}
-          viewport={{ once: false }}
-          className="text-gray-400 text-sm sm:text-base max-w-xl mx-auto leading-relaxed"
+          variants={SlideUp(0.4)}
+          initial="hidden"
+          whileInView="visible"
+          viewport={{ once: true }}
+          className="text-gray-300 text-sm md:text-base max-w-lg mx-auto leading-relaxed"
         >
-          Transparent details on order dispatch, delivery timelines, and secure
-          watch packaging.
+          Transparent details on order dispatch, delivery timelines, and secure watch packaging.
         </motion.p>
       </div>
     </section>
   );
 };
 
-export default Heroshipping;
+export default ShippingPolicy;

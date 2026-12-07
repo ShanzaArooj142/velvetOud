@@ -1,5 +1,7 @@
 import React from "react";
 import { Link } from "react-router-dom";
+import { motion } from "framer-motion";
+import { FadeIn, SlideDown, SlideLeft, SlideRight, SlideUp, ZoomIn } from "../utility/Animation";
 
 const ReturnHero = () => {
   return (
@@ -16,20 +18,39 @@ const ReturnHero = () => {
 
         {/* Left Column */}
         <div className="lg:col-span-7 border-l-2 border-[#C6A15B] pl-6 md:pl-10">
-          <p className="text-[#C6A15B] text-xs uppercase tracking-[0.28em] mb-2">
-            Returns &amp; Exchanges
-          </p>
+          <motion.p 
+           variants={ZoomIn(0.2)}
+            initial="hidden"
+            whileInView="visible"
+            viewport={{ once: true }}
+          
+          
+          className="text-[#C6A15B] text-xs uppercase tracking-[0.28em] mb-2">
+            Returns & Exchanges
+          </motion.p>
 
-          <h1 className="font-serif text-3xl sm:text-4xl md:text-5xl font-normal leading-tight tracking-wide mb-7">
+          <motion.h1
+            variants={SlideRight(0.4)}
+            initial="hidden"
+            whileInView="visible"
+            viewport={{ once: false }}
+          
+           className="font-serif text-3xl sm:text-4xl md:text-5xl font-normal leading-tight tracking-wide mb-7">
             <span className="block text-white">
               Returns Made <span className="italic text-[#C6A15B]">Simple</span>
             </span>
-          </h1>
+          </motion.h1>
 
           {/* Guarantee Badges */}
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 max-w-lg mb-8">
 
-            <div className="flex items-center gap-4 bg-[#121216]/90 border border-[#C6A15B]/30 rounded-xl p-4">
+            <motion.div 
+              variants={FadeIn(0.6)}
+             initial="hidden"
+             whileInView="visible"
+             viewport={{ once: true }}
+            
+             className="flex items-center gap-4 bg-[#121216]/90 border border-[#C6A15B]/30 rounded-xl p-4">
               <div className="w-10 h-10 rounded-lg border border-[#C6A15B]/50 flex items-center justify-center text-[#C6A15B] text-xs font-bold shrink-0">
                 07
               </div>
@@ -37,9 +58,15 @@ const ReturnHero = () => {
                 <p className="text-white text-sm font-medium">7-Day</p>
                 <p className="text-[#C6A15B] text-xs">Return Window</p>
               </div>
-            </div>
+            </motion.div>
 
-            <div className="flex items-center gap-4 bg-[#121216]/90 border border-[#C6A15B]/30 rounded-xl p-4">
+            <motion.div
+              variants={FadeIn(0.6)}
+             initial="hidden"
+             whileInView="visible"
+             viewport={{ once: true }}
+            
+             className="flex items-center gap-4 bg-[#121216]/90 border border-[#C6A15B]/30 rounded-xl p-4">
               <div className="w-10 h-10 rounded-lg border border-[#C6A15B]/50 flex items-center justify-center text-[#C6A15B] text-sm shrink-0">
                 ✓
               </div>
@@ -47,22 +74,32 @@ const ReturnHero = () => {
                 <p className="text-white text-sm font-medium">Insured</p>
                 <p className="text-[#C6A15B] text-xs">Courier Returns</p>
               </div>
-            </div>
+            </motion.div>
 
           </div>
 
           {/* CTA Button */}
-          <Link
+          <motion.Link
+           variants={ZoomIn(0.8)}
+            initial="hidden"
+            whileInView="visible"
+            viewport={{ once: false }}
             to="/contact"
             className="inline-block bg-[#C6A15B] text-[#0B0B0D] font-medium text-sm px-8 py-3.5 rounded-full hover:bg-[#d6b26d] transition duration-300 cursor-pointer"
           >
             Start a Return
-          </Link>
+          </motion.Link>
         </div>
 
         {/* Right Column */}
-        <div className="lg:col-span-5 flex justify-center">
-          <div className="relative w-full max-w-[340px]">
+        <div className="lg:col-span-5 flex justify-center overflow-hidden">
+          <motion.div 
+            variants={SlideLeft(0.10)}
+            initial="hidden"
+            whileInView="visible"
+            viewport={{ once: true }}
+           
+           className="relative w-full max-w-[340px]">
 
             {/* Asymmetric Luxury Frame */}
             <div className="relative p-3 bg-gradient-to-br from-[#C6A15B]/30 via-[#171512] to-[#C6A15B]/10 rounded-tl-[65px] rounded-tr-[20px] rounded-br-[65px] rounded-bl-[20px] shadow-[0_15px_50px_rgba(198,161,91,0.15)]">
@@ -101,7 +138,7 @@ const ReturnHero = () => {
               </div>
             </div>
 
-          </div>
+          </motion.div>
         </div>
 
       </div>
