@@ -62,7 +62,7 @@ const TermsHero = () => {
             <div className="absolute inset-0 bg-gradient-to-t from-[#0B0B0D] via-transparent to-[#0B0B0D]/50 z-10 pointer-events-none"></div>
 
             <img
-              src={VELVET_OUD_WATCH_URL}
+              src="/story1.jpeg"
               alt="VelvetOud Bespoke Luxury Watch"
               onError={(e) => {
                 e.currentTarget.style.display = "none";

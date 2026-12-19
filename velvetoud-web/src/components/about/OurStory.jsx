@@ -25,7 +25,7 @@ const OurStory = () => {
               className="group block cursor-pointer overflow-hidden rounded-xl"
             >
               <img
-                src="/about2.jpeg"
+                src="/aboutt3.jpeg"
                 alt="Men's Watch"
                 className="w-full h-[320px] object-cover rounded-xl transition duration-300 group-hover:scale-105"
               />
@@ -43,7 +43,7 @@ const OurStory = () => {
               className="group block cursor-pointer overflow-hidden rounded-xl"
             >
               <img
-                src="/about3.jpeg"
+                src="/homeing2.jpeg"
                 alt="Women's Watch"
                 className="w-full h-[320px] object-cover rounded-xl transition duration-300 group-hover:scale-105"
               />
