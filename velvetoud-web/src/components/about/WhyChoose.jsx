@@ -39,13 +39,13 @@ const WhyChoose = () => {
             viewport={{ once: true }}
          className="text-center mb-14">
           <p className="text-[#C6A15B] uppercase tracking-[4px] text-xs md:text-sm mb-3">
-            The VelvetOud Difference
+            The VoRa Difference
           </p>
 
           <h2 className="text-4xl md:text-5xl font-serif mb-4">
             Why Choose{" "}
             <span className="text-[#C6A15B] italic">
-              VelvetOud?
+              VoRa?
             </span>
           </h2>
 

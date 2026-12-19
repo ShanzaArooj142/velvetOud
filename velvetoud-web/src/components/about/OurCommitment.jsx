@@ -66,7 +66,7 @@ const OurCommitment = () => {
             whileInView="visible"
             viewport={{ once: true }}
            className="text-gray-300 text-sm md:text-base leading-[1.7] mb-8">
-            At VelvetOud, trust comes from clear terms, careful
+            At VoRa, trust comes from clear terms, careful
             packing, and standing behind every order we ship.
           </motion.p>
 

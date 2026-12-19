@@ -100,7 +100,7 @@ const OurStory = () => {
             viewport={{ once: false }}
             className="text-gray-400 leading-[1.7] mb-5"
           >
-            VelvetOud started with a simple idea: a good watch
+            VoRa started with a simple idea: a good watch
             should fit naturally into daily life without feeling
             overdone. We focus on clean dials, balanced proportions,
             and comfortable straps that sit right on the wrist.

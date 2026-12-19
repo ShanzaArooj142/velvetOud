@@ -2,14 +2,7 @@
 import React from "react";
 import { Link } from "react-router-dom";
 import { motion } from "framer-motion";
-import {
-  FadeIn,
-  SlideDown,
-  SlideLeft,
-  SlideRight,
-  SlideUp,
-  ZoomIn
-} from "../utility/Animation";
+import {  FadeIn, SlideDown,  SlideLeft,  SlideRight, SlideUp,  ZoomIn} from "../utility/Animation";
 
 const MotionLink = motion(Link);
 

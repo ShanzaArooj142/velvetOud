@@ -30,7 +30,7 @@ const AboutHero = () => {
             <span className="w-8 h-[1px] bg-[#C6A15B]"></span>
 
             <p className="text-[#C6A15B] uppercase tracking-[4px] text-xs md:text-sm">
-              About VelvetOud
+              About VORA
             </p>
           </motion.div>
 

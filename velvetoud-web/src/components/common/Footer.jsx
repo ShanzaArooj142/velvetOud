@@ -13,7 +13,7 @@ const Footer = () => {
             <a href="/" className="group inline-flex items-center gap-3 mb-3">
               <div className="p-1.5 rounded-full border border-[#C6A15B]/50 bg-[#141417] shadow-[0_0_15px_rgba(198,161,91,0.18)] group-hover:border-[#C6A15B] transition">
                 <img
-                  src="/watchlogo.jpeg"
+                  src="/logoimg.jpeg"
                   alt="VelvetOud"
                   className="h-14 w-14 rounded-full object-cover group-hover:scale-105 transition"
                 />
@@ -21,7 +21,7 @@ const Footer = () => {
 
               <div>
                 <h2 className="text-2xl text-[#C6A15B] font-serif tracking-wider">
-                  VelvetOud
+                  VoRa
                 </h2>
                 <span className="text-[11px] uppercase tracking-[0.2em] text-gray-400">
                   Luxury Watches
@@ -100,7 +100,7 @@ const Footer = () => {
         {/* Bottom Bar: Social + Copyright */}
         <div className="border-t border-[#C6A15B]/30 mt-6 pt-4 flex flex-col sm:flex-row justify-between items-center gap-3 text-xs text-gray-400">
           <p className="text-gray-500">
-            © 2026 <span className="text-[#C6A15B]">VelvetOud</span>. Timeless Elegance.
+            © 2026 <span className="text-[#C6A15B]">VoRa</span>. Timeless Elegance.
           </p>
 
           <div className="flex gap-6">

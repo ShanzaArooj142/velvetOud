@@ -10,12 +10,12 @@ const Navbar = () => {
         {/* Brand Name and Logo */}
         <a href="/" className="flex items-center gap-2 shrink-0 ">
           <img
-            src="/watchlogo.jpeg"
+            src="/logoimg.jpeg"
             alt="VelvetOud"
             className="h-12 w-12 object-contain rounded-full"
           />
           <span className="text-[#C6A15B] text-2xl font-serif tracking-wider">
-            VelvetOud
+            VoRa
           </span>
         </a>
 
