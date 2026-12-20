@@ -5,9 +5,9 @@ require('dotenv').config();
 const app = express();
 app.use(express.json());
 
-//app.use('/api/categories', require('./routes/categoryRoutes'));
-//app.use('/api/subcategories', require('./routes/subcategoryRoutes'));
-//app.use('/api/products', require('./routes/productRoutes'));
+app.use('/api/categories', require('./routes/categoryRoutes'));
+app.use('/api/subcategories', require('./routes/subcategoryRoutes'));
+app.use('/api/products', require('./routes/productRoutes'));
 
 const PORT = process.env.PORT || 3000;
 
