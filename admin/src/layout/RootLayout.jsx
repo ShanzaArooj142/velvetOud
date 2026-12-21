@@ -5,7 +5,7 @@ import Sidebar from '../components/Sidebar'
 
 const RootLayout = () => {
   return (
-    <div className="min-h-screen flex flex-col">
+    <div className="min-h-screen flex flex-col bg-[#0B0B0D]">
       <Header />
       <div className="flex flex-1">
         <Sidebar />
